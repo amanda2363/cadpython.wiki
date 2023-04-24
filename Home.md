@@ -7,9 +7,9 @@ Este é o exemplo de cogigo em python:
 ***
 
 ## NovoTec 24/04/2023
+
 "CND" para entrar no windons (uma tela preta)
 escrever o codigo:
 python --version
 
-e para sair
-exit()
+e para sair "exit()"
