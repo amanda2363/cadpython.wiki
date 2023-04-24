@@ -10,6 +10,6 @@ Este é o exemplo de cogigo em python:
 
 "CND" para entrar no windons (uma tela preta)
 escrever o codigo:
-python --version
+`python --version`
 
-e para sair "exit()"
+e para sair `exit()`
