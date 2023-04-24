@@ -17,3 +17,6 @@ e para sair `exit()`
 identaçao:
 `if 5>2:`
 (tecla tab) `print("cinco e maior que dois")`
+`dir` exibir as pastas
+`cd` entrar nas pastas
+`cd..` sair das pastas
