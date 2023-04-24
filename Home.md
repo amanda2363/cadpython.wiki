@@ -14,6 +14,6 @@ escrever o codigo:
 `python --version`
 
 e para sair `exit()`
-identaçao
+identaçao:
 `if 5>2:`
 (tecla tab) `print("cinco e maior que dois")`
