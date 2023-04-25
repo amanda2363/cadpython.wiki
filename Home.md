@@ -26,8 +26,6 @@ identaçao:
 `int()` (inteiro)
 `float()` (real)
 
-# NovoTec 25/04/2023
-
 ## somador.py
 
 `num1=input("digite um numero:")`
@@ -36,6 +34,8 @@ identaçao:
 `y=float(num2)`
 `resultado=x*y`
 `print(resultado)`
+
+# NovoTec 25/04/2023
 
 ##  multiplicador.py
 
