@@ -25,6 +25,7 @@ identaçao:
 `str()` (palavra ou frase)
 `int()` (inteiro)
 `float()` (real)
+`input()` (ele recebe os dados dos usuarios)
 
 ## somador.py
 
@@ -45,3 +46,15 @@ identaçao:
 `y=int(num2)`
 `resultado=x*y`
 `print(resultado)`
+
+## progama.py
+
+`print ("Qual e a dua idade?")`
+`idade= input()`
+`x= int (idade)`
+`if x>= 18:`
+        `print ("voce e maior de idade")`
+`if x<= 18:`
+        `print ("voce e menor de idade")`
+
+
