@@ -6,7 +6,7 @@ Este é o exemplo de cogigo em python:
 
 ***
 
-## NovoTec 24/04/2023
+# NovoTec 24/04/2023
 
 "CMD" para entrar no windons (uma tela preta)
 escrever o codigo:
@@ -26,7 +26,9 @@ identaçao:
 `int()` (inteiro)
 `float()` (real)
 
-## NovoTec 25/04/2023
+# NovoTec 25/04/2023
+
+## somador.py
 
 `num1=input("digite um numero:")`
 `num2=input("digite outro numero:")`
@@ -35,7 +37,7 @@ identaçao:
 `resultado=x*y`
 `print(resultado)`
 
-# multiplicador.py
+##  multiplicador.py
 
 `num1=input("digite um numero:")`
 `num2=input("digite outro numero:")`
