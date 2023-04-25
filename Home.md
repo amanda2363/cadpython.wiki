@@ -57,4 +57,8 @@ identaçao:
 `if x<= 18:`
         `print ("voce e menor de idade")`
 
+## Amandagame
+pega o arquivo e inserir no script e dps vai para
+`script.rpy`
+
 
