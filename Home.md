@@ -61,4 +61,6 @@ identaçao:
 pega o arquivo e inserir no script e dps vai para
 `script.rpy`
 
+va em Downloads e clica em renpy,dps  arrata para baixo clicando renpy-8.0.3-sdk
 
+clicando va em `renpy.exe`
