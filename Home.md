@@ -28,7 +28,7 @@ identaçao:
 
 # NovoTec 25/04/2023
 
-### somador.py
+## somador.py
 
 `num1=input("digite um numero:")`
 `num2=input("digite outro numero:")`
