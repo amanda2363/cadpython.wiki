@@ -25,3 +25,5 @@ identaçao:
 `str()` (palavra ou frase)
 `int()` (inteiro)
 `float()` (real)
+
+## NovoTec 25/04/2023
