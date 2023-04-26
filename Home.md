@@ -67,7 +67,8 @@ clicando va em `renpy.exe`
 
 # Novotec 26/04/2023
 colocamos imagens no jogo
-entramos no renpy
+entramos no renpy e fomos na area de documentos e entramos no https://www.renpy.org/doc/html/quickstart.html
+
 para colocar o cenario usamos o codigo `scene` + o nome
 para o personagem usamos png e colocamos o codigo `show` + o nome da foto
 para mudar a imagem(personagem) vamos na fala e colocamos `hide` e `show`
