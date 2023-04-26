@@ -64,3 +64,5 @@ pega o arquivo e inserir no script e dps vai para
 va em Downloads e clica em renpy,dps  arrata para baixo clicando renpy-8.0.3-sdk
 
 clicando va em `renpy.exe`
+
+https://the-image-editor.com/pt?gclid=CjwKCAjwl6OiBhA2EiwAuUwWZeXILYlz2WfCbv9M53mgYdGQaXzKM-g497ZPkXzZb36Hilg67hLkgxoCBXkQAvD_BwE
