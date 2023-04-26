@@ -65,3 +65,11 @@ va em Downloads e clica em renpy,dps  arrata para baixo clicando renpy-8.0.3-sdk
 
 clicando va em `renpy.exe`
 
+# Novotec 26/04/2023
+colocamos imagens no jogo
+entramos no renpy
+para colocar o cenario usamos o codigo `scene` + o nome
+para o personagem usamos png e colocamos o codigo `show` + o nome da foto
+para mudar a imagem(personagem) vamos na fala e colocamos `hide` e `show`
+
+foi oq fizemos hj
