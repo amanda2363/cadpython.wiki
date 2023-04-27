@@ -74,3 +74,5 @@ para o personagem usamos png e colocamos o codigo `show` + o nome da foto
 para mudar a imagem(personagem) vamos na fala e colocamos `hide` e `show`
 
 foi oq fizemos hj
+
+# Novotec 27/04/23
