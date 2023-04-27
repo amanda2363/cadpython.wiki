@@ -76,3 +76,23 @@ para mudar a imagem(personagem) vamos na fala e colocamos `hide` e `show`
 foi oq fizemos hj
 
 # Novotec 27/04/23
+
+### 1 - O que é RENPY?
+
+R: o renpy é uma visual novel.
+
+### 2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+
+R: acessamos o site oficial do renpy, realizamos o download, em seguida, descompactamos a pasta zip do jogo, e instalamos, , descompactada e mandamos a pasta game para um pasta vazia em seguida, entramos na pasta renpy.exe e passamos pelas configurações iniciais, clicamos em criar novo projeto e seguimos os passos que é pedido um dos passos é selecionar uma pasta ( no caso a que criamos e jogamos a pasta game dentro), abrimos a pasta criada no vs code estúdio, lá é possível fazer as mudanças e os acréscimos no game.
+
+### 3 - Qual o comando para criar um novo personagem?
+
+R: `define i = Character('nome')`
+ `define s = Character('nome')`
+
+### 4 - Como exibir a fala do personagem?
+
+R: é preciso anunciar qual personagem vai falar usando comando:
+
+`show`  nome do personagem
+em seguida digitar o `"Character"` que define o personagem e na mesma linha escrever dentro de aspas a fala
