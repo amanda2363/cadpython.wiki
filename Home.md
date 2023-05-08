@@ -135,3 +135,14 @@ https://github.com/amanda2363/cadpython/commit/8e0fbcf7ba8dd7cf1966b60b24b62f6f5
 `nome=input("Qual seu nome?")`
 `print("Seja bem vindo",nome)`
 
+### 5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
+
+`f=input("Qual a temperatura em graus fahrenheit?")`
+`x=float(f)`
+`print (x)`
+`c = 5 * ((f-32) / 9)`
+`print(c)`
+
+
+
+
