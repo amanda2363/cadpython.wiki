@@ -127,6 +127,6 @@ label marry:
 
 `"And so, we become a visual novel creating` duo."
 
-# Novotec 03/05/23
+# Novotec 
 
 
