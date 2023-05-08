@@ -129,9 +129,8 @@ label marry:
 
 # Novotec 08/05/2023
 ### 5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].
-nome=input("Qual e o seu nome?")
-print("Seja muito bem vind",nome)
 
+https://github.com/amanda2363/cadpython/commit/8e0fbcf7ba8dd7cf1966b60b24b62f6f59acff6e#diff-92f3a81b1a7986a103e6d62b7c665fdae9e0c94252a46feeba11e66bd70cec0b
 
 
 
