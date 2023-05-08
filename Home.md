@@ -132,5 +132,6 @@ label marry:
 
 https://github.com/amanda2363/cadpython/commit/8e0fbcf7ba8dd7cf1966b60b24b62f6f59acff6e#diff-92f3a81b1a7986a103e6d62b7c665fdae9e0c94252a46feeba11e66bd70cec0b
 
-
+`nome=input("Qual seu nome?")`
+`print("Seja bem vindo",nome)`
 
