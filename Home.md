@@ -127,6 +127,11 @@ label marry:
 
 `"And so, we become a visual novel creating` duo."
 
-# Novotec 
+# Novotec 08/05/2023
+### 5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].
+nome=input("Qual e o seu nome?")
+print("Seja muito bem vind",nome)
+
+
 
 
