@@ -143,6 +143,8 @@ https://github.com/amanda2363/cadpython/commit/8e0fbcf7ba8dd7cf1966b60b24b62f6f5
 `c = 5 * ((f-32) / 9)`
 `print(c)`
 
+# Novotec 09/05/23
+
 
 
 
