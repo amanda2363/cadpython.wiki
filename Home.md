@@ -145,6 +145,26 @@ https://github.com/amanda2363/cadpython/commit/8e0fbcf7ba8dd7cf1966b60b24b62f6f5
 
 # Novotec 09/05/23
 
+### 5.3 - Faça um programa que peça para o usuario digitar uma letra e verifique se a letra é vogal ou consoante
 
+https://github.com/amanda2363/cadpython/blob/main/GAYbriel/seravogal.py
 
+`#Faça um programa que peça para o usuario digitar uma letra `
+`#e verifique se a letra é vogal ou consoante`
 
+`letrinha=input("Digite uma letra:\n")`
+`print("voce digitou", letrinha)`
+`if letrinha=="a":`
+    `print("voce digitou uma vogal a")`
+`elif letrinha=="e":`
+    `print("voce digitou uma vogal e")`
+`elif letrinha=="i":`
+    `print("voce digitou uma vogal i")`
+`elif letrinha=="o":`
+    `print("voce digitou uma vogal o")`
+`elif letrinha=="u":`
+    `print ("voce digitou uma vogal")`
+`elif letrinha=="aeiou":`
+    `print("voce digitou uma vogal")`
+`else:`
+    `print("Voce digitou uma cosoante")`
