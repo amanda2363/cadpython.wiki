@@ -172,4 +172,4 @@ https://github.com/amanda2363/cadpython/blob/main/GAYbriel/seravogal.py
 6 - Listas em Python
 Para criar uma lista em python declare vários itens usando colchetes como no exemplo:
 
-vogais=["a","e","i","o","u"]
+`vogais=["a","e","i","o","u"]`
