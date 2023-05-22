@@ -168,3 +168,8 @@ https://github.com/amanda2363/cadpython/blob/main/GAYbriel/seravogal.py
     `print("voce digitou uma vogal")`
 `else:`
     `print("Voce digitou uma cosoante")`
+
+6 - Listas em Python
+Para criar uma lista em python declare vários itens usando colchetes como no exemplo:
+
+vogais=["a","e","i","o","u"]
